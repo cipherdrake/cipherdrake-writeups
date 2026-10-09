@@ -54,6 +54,12 @@ Sanitized write-ups from CTF machines (HackTheBox, Hacker101 CTF) and bug-bounty
 - [SSRF Host-Blocklist Parser Differentials, and Why Concealment Isn't Access Control](ctf/ssrf-blocklist-parser-differential-fieldnote-public.md)
 - [The Lock Was on the Wrong Door: When Authorization Binds to One HTTP Verb](ctf/per-verb-access-control-gap-fieldnote-public.md)
 - [The Hash Is Not the Secret: When a Session Token Is Just a Guessable Value in Disguise](ctf/derived-session-token-fieldnote-public.md)
+- [Turning a Store-and-Serve Fetch Endpoint Into an Internal Port Scanner](ctf/ssrf-fetch-oracle-to-internal-api-credential-fieldnote-public.md)
+- [Two authorities, one namespace: DNS enumeration is not vhost enumeration](ctf/dns-enumeration-is-not-vhost-enumeration-fieldnote-public.md)
+- [A correct guard, aimed at the wrong sink](ctf/correct-guard-wrong-sink-fieldnote-public.md)
+- [Trusting the client twice: room id and sender identity on the same channel](ctf/client-trusted-room-and-sender-identifiers-fieldnote-public.md)
+- [Validated but unbound: a recovery token checked for existence, never for ownership](ctf/validated-but-unbound-recovery-token-fieldnote-public.md)
+- [One Control Everywhere Except One: A Scheduler Tool and a Stale Backup Both Reached Root](ctf/scheduler-rce-and-backup-credential-store-fieldnote-public.md)
 
 ## GraphQL & Object Authorization
 
