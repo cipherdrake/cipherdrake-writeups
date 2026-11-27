@@ -60,6 +60,11 @@ Sanitized write-ups from CTF machines (HackTheBox, Hacker101 CTF) and bug-bounty
 - [Trusting the client twice: room id and sender identity on the same channel](ctf/client-trusted-room-and-sender-identifiers-fieldnote-public.md)
 - [Validated but unbound: a recovery token checked for existence, never for ownership](ctf/validated-but-unbound-recovery-token-fieldnote-public.md)
 - [One Control Everywhere Except One: A Scheduler Tool and a Stale Backup Both Reached Root](ctf/scheduler-rce-and-backup-credential-store-fieldnote-public.md)
+- [The Allowlist That Trusted Its Own Answer: Client-Side Prototype Pollution to Session Theft](ctf/client-side-prototype-pollution-script-gadget-fieldnote-public.md)
+- [When a Security Check Reads Right and Tests Nothing: Reversed Arguments, Prefix Allowlists, and Logging as an Attacker Primitive](ctf/reversed-guard-and-logging-side-effect-fieldnote-public.md)
+- [SQL injection with the errors switched off, blind XXE proven by callback, and a credential chain that ends in a vault guarding root](ctf/suppressed-error-sqli-blind-xxe-and-credential-chain-fieldnote-public.md)
+- [Session-store SQL injection to forged identity, an internal-only vhost behind an open port, and a privileged helper that trusts the search path](ctf/session-store-sqli-forged-identity-and-internal-vhost-fieldnote-public.md)
+- [A CLI that expands @file arguments, a weak admin hash, and a stored root key that decrypts for any administrator](ctf/file-argument-expansion-read-to-stored-root-key-fieldnote-public.md)
 
 ## GraphQL & Object Authorization
 
