@@ -2,8 +2,6 @@
 title: "Two authorities, one namespace: DNS enumeration is not vhost enumeration"
 author: CipherDrake
 date: "2026-09-20"
-category: "field note"
-visibility: "public"
 tags:
   - dns
   - axfr
@@ -11,6 +9,7 @@ tags:
   - lfi
   - path-traversal
   - privilege-escalation
+visibility: "public"
 ---
 
 # Two authorities, one namespace: DNS enumeration is not vhost enumeration

@@ -1,7 +1,7 @@
 ---
 title: "Field note: firmware secrets behind XOR + a hardware-check decoy"
 author: CipherDrake
-category: "field-note"
+date: 2026-07-01
 tags:
   - ctf
   - reversing

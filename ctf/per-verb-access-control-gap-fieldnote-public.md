@@ -3,8 +3,6 @@ title: "The Lock Was on the Wrong Door: When Authorization Binds to One HTTP Ver
 author: CipherDrake
 date: 2026-09-06
 tags: [appsec, broken-access-control, http-verb-tampering, sqli, blind-sqli, authorization, methodology]
-status: published
-sanitized: true (no target identity, platform, endpoints, parameters, or ids)
 visibility: public
 ---
 

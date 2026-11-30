@@ -1,10 +1,9 @@
 ---
 title: "Redirects Don't Need Splitting: Cookie-Path Scoping as the Real CRLF Injection Payload"
 author: CipherDrake
-visibility: "public"
-category: field-note
-tags: [ctf, web, crlf-injection, http-headers, cookies, xss, http-smuggling, reverse-proxy]
 date: "2026-07-25"
+tags: [ctf, web, crlf-injection, http-headers, cookies, xss, http-smuggling, reverse-proxy]
+visibility: "public"
 ---
 
 # Redirects Don't Need Splitting: Cookie-Path Scoping as the Real CRLF Injection Payload

@@ -1,10 +1,7 @@
 ---
 title: "Field note: detecting NTDS.dit theft via volume shadow copy"
 author: CipherDrake
-category: dfir-fieldnote
-technique: "OS Credential Dumping: NTDS (T1003.003) via VSS"
 date: "2026-06-19"
-status: complete
 tags: [dfir, windows, active-directory, ntds, vss, shadow-copy, evtx, mft, detection, T1003.003]
 visibility: "public"
 ---

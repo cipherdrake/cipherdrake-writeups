@@ -1,11 +1,8 @@
 ---
 title: "Two Readers, One String: An Address-Validator Bypass That Ends in Template Injection"
 author: CipherDrake
-category: fieldnote
 date: "2026-08-18"
 tags: [parser-differential, input-validation, ssti, template-injection, ruby]
-status: published
-sanitized: true (no target identity, platform, domains, flag values, or payload text)
 visibility: public
 ---
 

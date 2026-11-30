@@ -2,10 +2,7 @@
 title: "Three Parameters, One Shell Command, One Unvalidated: Validator Asymmetry as an Injection Primitive"
 author: CipherDrake
 date: "2026-06-28"
-category: fieldnote
 tags: [appsec, ctf, command-injection, input-validation, api-security, methodology, recognition]
-status: published
-sanitized: true (no target identity, platform, hostnames, IPs, usernames, or verbatim error strings)
 visibility: public
 ---
 

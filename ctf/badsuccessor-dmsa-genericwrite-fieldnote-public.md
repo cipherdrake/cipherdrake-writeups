@@ -2,10 +2,7 @@
 title: "Patched Is Not Dead: BadSuccessor Scoped to Whatever You Can Write"
 author: CipherDrake
 date: "2026-06-18"
-category: fieldnote
 tags: [active-directory, ctf, badsuccessor, dmsa, privilege-escalation, acl-abuse, windows, methodology]
-status: published
-sanitized: true (no target identity, platform, hostnames, IPs, usernames, or verbatim error strings)
 visibility: public
 ---
 

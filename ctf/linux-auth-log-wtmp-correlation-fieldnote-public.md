@@ -3,8 +3,6 @@ title: "Two Logs, One Intrusion: Correlating auth.log and wtmp to Expose an SSH 
 author: CipherDrake
 date: 2026-09-06
 tags: [blueteam, dfir, linux, ssh, brute-force, auth-log, wtmp, persistence, t1136.001, methodology]
-status: published
-sanitized: true (no target identity, platform, hostnames, IPs, usernames, or paths)
 visibility: public
 ---
 

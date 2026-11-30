@@ -4,7 +4,7 @@ Sanitized write-ups from CTF machines (HackTheBox, Hacker101 CTF) and bug-bounty
 
 ---
 
-## Active Directory — Offense
+## Active Directory, Offense
 
 - [ACL ladder + a credential vault + GenericWrite → Kerberoast → DCSync](ctf/ad-acl-ladder-vault-kerberoast-dcsync-fieldnote-public.md)
 - [The AD object-control chain that ends in AD CS ESC9](ctf/ad-acl-chain-to-adcs-esc9-fieldnote-public.md)
@@ -96,6 +96,10 @@ Sanitized write-ups from CTF machines (HackTheBox, Hacker101 CTF) and bug-bounty
 - [Nine Things a Target That Doesn't Break Will Teach You](bugbounty/hardened-multitenant-negative-results-fieldnote-public.md)
 
 ---
+
+## Exams
+
+- [CWES: how I prepared, and what the exam asks of you](ctf/cwes-exam-review-public.md)
 
 ## Sanitization standard
 

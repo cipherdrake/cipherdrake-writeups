@@ -2,8 +2,6 @@
 title: "Phantom Published Templates: How a CA's Own Template List Becomes an ESC1 Primitive"
 author: CipherDrake
 date: "2026-08-14"
-category: field-note
-visibility: public
 tags:
   - adcs
   - active-directory
@@ -11,6 +9,7 @@ tags:
   - certificate-templates
   - privilege-escalation
   - field-note
+visibility: public
 ---
 
 # Phantom Published Templates: How a CA's Own Template List Becomes an ESC1 Primitive

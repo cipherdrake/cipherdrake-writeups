@@ -2,7 +2,6 @@
 title: "When a Security Check Reads Right and Tests Nothing: Reversed Arguments, Prefix Allowlists, and Logging as an Attacker Primitive"
 author: CipherDrake
 date: "2026-09-08"
-visibility: "public"
 tags:
  - ctf
  - web
@@ -13,6 +12,7 @@ tags:
  - insecure-randomness
  - toctou
  - code-review
+visibility: "public"
 ---
 
 # When a Security Check Reads Right and Tests Nothing: Reversed Arguments, Prefix Allowlists, and Logging as an Attacker Primitive

@@ -3,8 +3,6 @@ title: "The Hash Is Not the Secret: When a Session Token Is Just a Guessable Val
 author: CipherDrake
 date: 2026-09-06
 tags: [appsec, ctf, session-management, broken-authentication, predictable-token, account-takeover, owasp-a01, owasp-a07, methodology]
-status: published
-sanitized: true (no target identity, platform, endpoints, cookie names, or ids)
 visibility: public
 ---
 

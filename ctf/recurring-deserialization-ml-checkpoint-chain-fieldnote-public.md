@@ -1,10 +1,7 @@
 ---
 title: "Field note: the same deserialization bug, three different components, three trust boundaries"
 author: CipherDrake
-category: "web"
-vulnerability_class: "Insecure Deserialization (CWE-502)"
 date: "2026-07-20"
-status: "complete"
 tags:
   - ctf
   - web

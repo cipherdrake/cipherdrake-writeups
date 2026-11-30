@@ -3,8 +3,6 @@ title: "The Sibling Type That Leaks: GraphQL Private-Field Exposure and the Unen
 author: CipherDrake
 date: 2026-06-18
 tags: [appsec, ctf, graphql, idor, bola, broken-access-control, introspection, methodology]
-status: published
-sanitized: true (no target identity, platform, endpoints, operation names, ids, or real flag)
 visibility: public
 ---
 

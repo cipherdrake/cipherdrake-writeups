@@ -2,7 +2,6 @@
 title: "The Allowlist That Trusted Its Own Answer: Client-Side Prototype Pollution to Session Theft"
 author: CipherDrake
 date: "2026-09-09"
-visibility: "public"
 tags:
   - ctf
   - web
@@ -13,6 +12,7 @@ tags:
   - csp
   - session-hijacking
   - fieldnote
+visibility: "public"
 ---
 
 # The Allowlist That Trusted Its Own Answer: Client-Side Prototype Pollution to Session Theft

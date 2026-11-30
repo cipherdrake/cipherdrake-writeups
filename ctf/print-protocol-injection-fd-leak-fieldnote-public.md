@@ -1,8 +1,7 @@
 ---
 title: "Field Note: Print-Protocol Injection, Path-Traversal, and a Security Feature That Leaks Root"
 author: CipherDrake
-category: fieldnote
-visibility: "public"
+date: 2026-07-12
 tags:
   - fieldnote
   - command-injection
@@ -10,6 +9,7 @@ tags:
   - confused-deputy
   - fd-leak
   - ipc
+visibility: "public"
 ---
 
 # Field Note: Print-Protocol Injection, Path-Traversal, and a Security Feature That Leaks Root

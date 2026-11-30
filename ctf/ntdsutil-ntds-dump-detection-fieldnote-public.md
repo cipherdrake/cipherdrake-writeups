@@ -1,10 +1,7 @@
 ---
 title: "Field note: detecting NTDS.dit theft via ntdsutil (the ESENT trail)"
 author: CipherDrake
-category: dfir-fieldnote
-technique: "OS Credential Dumping: NTDS (T1003.003) via ntdsutil + VSS/ESE"
 date: "2026-06-19"
-status: complete
 tags: [dfir, windows, active-directory, ntds, ntdsutil, esent, vss, evtx, detection, T1003.003]
 visibility: "public"
 ---

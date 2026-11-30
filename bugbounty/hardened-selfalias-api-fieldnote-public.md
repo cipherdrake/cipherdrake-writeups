@@ -3,8 +3,6 @@ title: "The Self-Alias Wall: IDOR Testing an API That Never Hands You an Object 
 author: CipherDrake
 date: 2026-07-08
 tags: [appsec, bug-bounty, idor, bola, broken-access-control, mass-assignment, methodology, burp]
-status: published
-sanitized: true (no target identity, endpoints, field names, ids, vendor/product names, or verbatim error strings)
 visibility: public
 ---
 

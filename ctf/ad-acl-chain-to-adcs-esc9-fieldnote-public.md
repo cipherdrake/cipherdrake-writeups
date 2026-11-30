@@ -1,7 +1,7 @@
 ---
 title: "Field note: the AD object-control chain that ends in AD CS ESC9"
 author: CipherDrake
-category: "field-note"
+date: 2026-07-03
 tags:
   - active-directory
   - bloodhound

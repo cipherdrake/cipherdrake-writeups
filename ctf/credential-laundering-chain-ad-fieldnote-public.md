@@ -1,7 +1,7 @@
 ---
 title: "Field note: the credential-laundering chain on an AD box"
 author: CipherDrake
-category: "field-note"
+date: 2026-07-03
 tags:
   - active-directory
   - smb

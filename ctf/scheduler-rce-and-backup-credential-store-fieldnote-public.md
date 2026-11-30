@@ -1,10 +1,7 @@
 ---
 title: "One Control Everywhere Except One: A Scheduler Tool and a Stale Backup Both Reached Root"
 author: CipherDrake
-category: "ctf"
-difficulty: "medium"
 date: "2026-09-24"
-status: "complete"
 tags:
   - ctf
   - linux

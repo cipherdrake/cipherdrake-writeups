@@ -3,8 +3,6 @@ title: "One RC4 Ticket in a Field of AES: Detecting Kerberoasting Across the DC 
 author: CipherDrake
 date: 2026-06-19
 tags: [blueteam, dfir, active-directory, kerberos, kerberoasting, detection, event-4769, powershell-logging, prefetch, methodology]
-status: published
-sanitized: true (no target identity, platform, hostnames, IPs, usernames, account names, or paths)
 visibility: public
 ---
 

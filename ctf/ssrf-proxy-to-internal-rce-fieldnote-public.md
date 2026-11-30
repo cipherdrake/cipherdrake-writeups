@@ -1,7 +1,7 @@
 ---
 title: "Field note: response-returning SSRF as a tunnel to an internal service's RCE"
 author: CipherDrake
-category: "fieldnote"
+date: "2026-06-19"
 tags:
   - appsec
   - ssrf
@@ -11,7 +11,6 @@ tags:
   - gtfobins
   - privilege-escalation
 visibility: "public"
-date: "2026-06-19"
 ---
 
 # Response-returning SSRF as a tunnel to an internal service's RCE

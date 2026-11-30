@@ -1,16 +1,7 @@
 ---
 title: "Field Note: Cloud-Native SSRF Chain, IAM Proxy Bypass, and Privileged Container Core-Pattern Escape"
 author: CipherDrake
-category: "field-note"
 date: "2026-07-13"
-techniques:
-  - ssrf-filter-bypass
-  - imds-credential-extraction
-  - iam-proxy-bypass
-  - queue-injection-rce
-  - bash-func-entrypoint-bypass
-  - container-escape-core-pattern
-  - overlay-upperdir-host-write
 tags:
   - cloud-native
   - ssrf

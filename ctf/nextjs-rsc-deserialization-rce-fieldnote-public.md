@@ -2,10 +2,7 @@
 title: "Two Doors, One Failure: Framework Deserialization RCE and a Debugger Left Open to Root"
 author: CipherDrake
 date: "2026-06-06"
-category: fieldnote
 tags: [appsec, ctf, nextjs, deserialization, prototype-pollution, rce, privilege-escalation, exposed-debugger, methodology]
-status: published
-sanitized: true (no target identity, platform, hostnames, IPs, usernames, or verbatim error strings)
 visibility: public
 ---
 

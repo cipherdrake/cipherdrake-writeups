@@ -3,8 +3,6 @@ title: "Trust the Hostname, Not the Origin: How a Permissive Subdomain Pattern B
 author: CipherDrake
 date: 2026-07-17
 tags: [appsec, bug-bounty, code-injection, cwe-94, xss, client-side, paas, methodology]
-status: published
-sanitized: true (no target identity, endpoints, parameter names, function names, ids, vendor/product names, or verbatim error strings)
 visibility: public
 ---
 

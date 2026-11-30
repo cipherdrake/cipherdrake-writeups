@@ -1,7 +1,6 @@
 ---
 title: "Field note: session-store SQL injection to forged identity, an internal-only vhost behind an open port, and a privileged helper that trusts the search path"
 author: CipherDrake
-category: fieldnote
 date: "2026-11-24"
 tags:
   - fieldnote

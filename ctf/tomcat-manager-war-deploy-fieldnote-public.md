@@ -1,7 +1,7 @@
 ---
 title: "Field note: management-deploy interface on default creds -> RCE as the service account"
 author: CipherDrake
-category: "fieldnote"
+date: "2026-06-19"
 tags:
   - appsec
   - tomcat
@@ -10,7 +10,6 @@ tags:
   - rce
   - windows-service-privilege
 visibility: "public"
-date: "2026-06-19"
 ---
 
 # Management deploy interface on default creds -> RCE as the service account

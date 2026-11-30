@@ -1,7 +1,7 @@
 ---
 title: "Client-Side Role Gate + Predictable Object ID: SQLi Auth Bypass Chained to a BOLA/IDOR, Field Note"
 author: CipherDrake
-visibility: public
+date: 2026-07-22
 tags:
   - ctf
   - web
@@ -9,6 +9,7 @@ tags:
   - auth-bypass
   - idor
   - broken-access-control
+visibility: public
 ---
 
 > **VISIBILITY: PUBLIC.** Sanitized; safe to post anywhere.

@@ -2,11 +2,8 @@
 title: "Nine Things a Target That Doesn't Break Will Teach You"
 author: CipherDrake
 date: 2026-08-08
-category: fieldnote
-visibility: public
-status: published
-sanitized: true (no target identity, endpoints, operation names, ids, vendor/product names, or verbatim error strings)
 tags: [bugbounty, authorization, multitenant, graphql, methodology, negative-results]
+visibility: public
 ---
 
 # Nine Things a Target That Doesn't Break Will Teach You

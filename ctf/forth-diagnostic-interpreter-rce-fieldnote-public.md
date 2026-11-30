@@ -1,7 +1,7 @@
 ---
 title: "Field note: debug interpreter with OS primitives = unauth RCE"
 author: CipherDrake
-category: "field-note"
+date: 2026-07-01
 tags:
   - ctf
   - misc

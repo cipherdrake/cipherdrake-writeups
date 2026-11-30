@@ -1,13 +1,14 @@
 ---
 title: "Upload-Filename Path Traversal to RCE via Execution-Permission Mismatch, Field Note"
 author: CipherDrake
-visibility: public
+date: 2026-07-18
 tags:
   - ctf
   - web
   - path-traversal
   - file-upload
   - rce
+visibility: public
 ---
 
 > **VISIBILITY: PUBLIC.** Sanitized; safe to post anywhere.

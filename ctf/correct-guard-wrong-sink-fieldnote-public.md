@@ -2,8 +2,6 @@
 title: "A correct guard, aimed at the wrong sink"
 author: CipherDrake
 date: "2026-09-20"
-category: "field note"
-visibility: public
 tags:
   - lfi-to-rce
   - broken-authentication
@@ -11,6 +9,7 @@ tags:
   - gtfobins
   - legacy-remote-login
   - privilege-escalation
+visibility: public
 ---
 
 # A correct guard, aimed at the wrong sink

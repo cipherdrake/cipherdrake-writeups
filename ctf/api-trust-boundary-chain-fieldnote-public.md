@@ -1,7 +1,7 @@
 ---
 title: "Field note: the API-that-trusts-the-client chain"
 author: CipherDrake
-category: "field-note"
+date: 2026-07-03
 tags:
   - web
   - api

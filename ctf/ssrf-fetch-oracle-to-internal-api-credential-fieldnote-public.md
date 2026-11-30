@@ -1,11 +1,8 @@
 ---
 title: "Turning a Store-and-Serve Fetch Endpoint Into an Internal Port Scanner"
 author: CipherDrake
-category: fieldnote
-tags: [ssrf, internal-api, port-scanning-oracle, credential-exposure, git-secrets, argument-injection, sudo-wildcard, methodology]
 date: "2026-09-18"
-status: published
-sanitized: true (no target identity, platform, hostnames, IPs, usernames, or verbatim error strings)
+tags: [ssrf, internal-api, port-scanning-oracle, credential-exposure, git-secrets, argument-injection, sudo-wildcard, methodology]
 visibility: public
 ---
 

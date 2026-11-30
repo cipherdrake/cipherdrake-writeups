@@ -1,8 +1,6 @@
 ---
 title: "Field note: boundaries enforced in the wrong place"
 author: CipherDrake
-category: "fieldnote"
-visibility: "public"
 date: "2026-07-01"
 tags:
   - fieldnote
@@ -11,6 +9,7 @@ tags:
   - credential-reuse
   - privilege-escalation
   - race-condition
+visibility: "public"
 ---
 
 # Field note: boundaries enforced in the wrong place

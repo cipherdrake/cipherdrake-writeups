@@ -1,7 +1,7 @@
 ---
 title: "Field note: app-RCE to host-root via a bind-mounted host home"
 author: CipherDrake
-category: "field-note"
+date: 2026-07-01
 tags:
   - ctf
   - linux

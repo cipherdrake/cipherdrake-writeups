@@ -1,7 +1,6 @@
 ---
 title: "Field note: when a privileged remote operation returns access-denied, suspect your output path before your privilege"
 author: CipherDrake
-category: fieldnote
 date: "2026-08-01"
 tags:
   - fieldnote

@@ -2,10 +2,7 @@
 title: "Trusted By Location, Not By Identity: Dev-Tooling RCE and the Hidden-Tools Antipattern"
 author: CipherDrake
 date: "2026-06-06"
-category: fieldnote
 tags: [appsec, ctf, rce, privilege-escalation, api-authorization, secrets-management, shadow-api, methodology]
-status: published
-sanitized: true (no target identity, platform, hostnames, IPs, usernames, or verbatim error strings)
 visibility: public
 ---
 

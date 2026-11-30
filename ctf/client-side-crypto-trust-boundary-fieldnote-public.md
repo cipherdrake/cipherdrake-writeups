@@ -1,7 +1,6 @@
 ---
 title: "Field note: client-side crypto is not a trust boundary, and neither is a filename sanitizer"
 author: CipherDrake
-category: fieldnote
 date: "2026-07-03"
 tags:
   - fieldnote

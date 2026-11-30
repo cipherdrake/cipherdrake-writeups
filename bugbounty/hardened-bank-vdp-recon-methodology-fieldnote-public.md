@@ -2,9 +2,8 @@
 title: "When the Whole Bank Is Hardened: Recon Methodology, PII-Safe Auth Testing, and Knowing When to Stop"
 author: CipherDrake
 date: 2026-07-22
-category: fieldnote
-visibility: public
 tags: [bugbounty, methodology, recon, vdp, banking, hardened-target, no-finding]
+visibility: public
 ---
 
 # When the Whole Bank Is Hardened: Recon Methodology, PII-Safe Auth Testing, and Knowing When to Stop

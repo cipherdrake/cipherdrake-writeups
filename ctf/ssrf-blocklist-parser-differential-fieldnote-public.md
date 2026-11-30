@@ -1,10 +1,8 @@
 ---
 title: "SSRF Host-Blocklist Parser Differentials, and Why Concealment Isn't Access Control"
 author: CipherDrake
-category: "web"
-tags: [ssrf, blocklist-bypass, parser-differential, ip-encoding, redirect-validation, information-disclosure, obfuscation, methodology]
 date: "2026-08-05"
-status: "complete"
+tags: [ssrf, blocklist-bypass, parser-differential, ip-encoding, redirect-validation, information-disclosure, obfuscation, methodology]
 visibility: "public"
 ---
 

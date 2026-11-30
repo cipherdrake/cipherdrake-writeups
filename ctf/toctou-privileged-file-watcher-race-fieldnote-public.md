@@ -2,10 +2,7 @@
 title: "The Gap Between Validate and Execute: A TOCTOU Race Against a Privileged File-Watcher"
 author: CipherDrake
 date: "2026-06-12"
-category: fieldnote
 tags: [appsec, ctf, toctou, race-condition, privilege-escalation, sqli, indirect-rce, linux, methodology]
-status: published
-sanitized: true (no target identity, platform, hostnames, IPs, usernames, or verbatim error strings)
 visibility: public
 ---
 

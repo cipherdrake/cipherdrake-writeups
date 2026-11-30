@@ -2,10 +2,8 @@
 title: The Control That Does Nothing Is Not Automatically a Finding
 author: CipherDrake
 date: 2026-08-02
-category: fieldnote
-visibility: public
-status: published
 tags: [bugbounty, access-control, triage, severity, methodology]
+visibility: public
 ---
 
 # The Control That Does Nothing Is Not Automatically a Finding

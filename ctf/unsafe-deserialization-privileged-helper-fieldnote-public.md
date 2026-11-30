@@ -1,7 +1,7 @@
 ---
 title: "Field note: render features that shell out, configs that store secrets, and privileged scripts that deserialize"
 author: CipherDrake
-category: fieldnote
+date: 2026-07-01
 tags:
   - fieldnote
   - command-injection

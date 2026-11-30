@@ -2,14 +2,13 @@
 title: "Trusting the client twice: room id and sender identity on the same channel"
 author: CipherDrake
 date: "2026-09-21"
-category: "field note"
-visibility: public
 tags:
   - broken-object-level-authorization
   - websocket-security
   - client-trusted-identifiers
   - message-forgery
   - session-cookie-hardening
+visibility: public
 ---
 
 # Trusting the client twice: room id and sender identity on the same channel

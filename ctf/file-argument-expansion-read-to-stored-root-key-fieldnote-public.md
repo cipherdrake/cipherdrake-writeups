@@ -1,7 +1,6 @@
 ---
 title: "Field note: a CLI that expands @file arguments, a weak admin hash, and a stored root key that decrypts for any administrator"
 author: CipherDrake
-category: fieldnote
 date: "2026-11-27"
 tags:
   - fieldnote

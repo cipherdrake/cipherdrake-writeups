@@ -1,7 +1,6 @@
 ---
 title: "Field note: SQL injection with the errors switched off, blind XXE proven by callback, and a credential chain that ends in a vault guarding root"
 author: CipherDrake
-category: fieldnote
 date: "2026-11-26"
 tags:
   - fieldnote

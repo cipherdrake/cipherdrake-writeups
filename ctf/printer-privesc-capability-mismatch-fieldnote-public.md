@@ -1,7 +1,7 @@
 ---
 title: "Field note: when the right exploit's check passes but its trigger silently no-ops"
 author: CipherDrake
-category: "fieldnote"
+date: "2026-07-02"
 tags:
   - fieldnote
   - windows
@@ -10,7 +10,6 @@ tags:
   - forced-authentication
   - exploit-diagnosis
 visibility: "public"
-date: "2026-07-02"
 ---
 
 # When the right exploit's check passes but its trigger silently no-ops
